@@ -1,0 +1,122 @@
+/* Variables */
+:root {
+    /* Color variables */
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+
+    --primary-rgb: 0, 123, 255;
+    --secondary-rgb: 108, 117, 125;
+    --light-rgb: 248, 249, 250;
+    --dark-rgb: 33, 37, 41;
+
+    /* hover transition duration */
+    --transition-duration: 0.4s;
+}
+
+/* Custom CSS for Bootstrap Cards */
+.card {
+    margin: 1rem;
+    border: none;
+    border-radius: 0;
+}
+
+.card-img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    height: 33vh;
+    border-radius: 0;
+}
+
+.card-title {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    opacity: 0;
+}
+
+/* hover effect for cards */
+.card:hover {
+    transform: scale(1.05);
+    transition: transform var(--transition-duration) ease-in-out;
+    z-index: 1;
+    box-shadow: 0 22px 43px rgba(var(--dark-rgb), 0.32);
+}
+
+.card:hover .card-img {
+    filter: brightness(66%);
+    transition: filter var(--transition-duration) ease-in-out;
+}
+
+.card:hover .card-title {
+    opacity: 1;
+    transition: opacity var(--transition-duration) ease-in-out;
+}
+
+
+
+
+/* Custom CSS for Modal */
+.modal-dialog {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    margin: auto;
+}
+
+.modal-content {
+    background-color: rgba(var(--dark-color), 0);
+    border: none;
+}
+
+/* Custom CSS for Carousel */
+.carousel {
+    background-color: rgba(var(--dark-color), 0);
+}
+
+.carousel-inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-item {
+    transition: transform 1s ease-in-out;
+    position: relative;
+    display: none;
+    float: left;
+    width: 100%;
+}
+
+.carousel-fade .active.carousel-item-start,
+.carousel-fade .active.carousel-item-end {
+    transition: opacity 0s 1s;
+}
+
+
+#carousel-image {
+    width: 100%;
+    max-height: 95vh;
+    max-width: 99vw;
+    object-fit: contain;
+}
+
+.carousel-caption {
+    text-shadow: 2px 2px 4px rgba(var(--primary-rgb), 0.8);
+    padding: 10px;
+    margin: 0;
+    color: var(--light-color);
+}
+
+.carousel-caption:hover {
+    transform: scale(1.27);
+    transition: transform var(--transition-duration) ease-in-out;
+    z-index: 1;
+    background-color: rgba(var(--dark-rgb), 0.5);
+    box-shadow: 0 22px 43px rgba(var(--dark-rgb), 0.32);
+
+}
